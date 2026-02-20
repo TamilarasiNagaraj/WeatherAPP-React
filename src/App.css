@@ -1,0 +1,56 @@
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+.app {
+  text-align: center;
+  height: 100vh;
+  padding-top: 60px;
+  background: linear-gradient(135deg, #5419b3, #acb6e5);
+}
+
+.container input {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  margin-right: 10px;
+}
+
+.container button {
+  padding: 10px 18px;
+  background: #222;
+  color: white;
+  border-radius: 8px;
+  border: none;
+}
+
+.card {
+  background: white;
+  width: 300px;
+  margin: 30px auto;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+}
+
+.error {
+  color: red;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+/* Spinner */
+.loader {
+  margin: 25px auto;
+  border: 6px solid #f3f3f3;
+  border-top: 6px solid black;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  100% { transform: rotate(360deg); }
+}
